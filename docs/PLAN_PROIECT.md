@@ -189,7 +189,7 @@ Separat: **2–3 ore de exersat modificări live** fără AI (de ex. câmp nou `
 
 - [ ] 0. Pregătire (Node.js, Firebase, GitHub)
 - [x] 1. Proiectul Express
-- [ ] 2. Proiectul Vue
+- [x] 2. Proiectul Vue
 - [ ] 3. Conexiunea Firestore
 - [ ] 4. Citirea datelor
 - [ ] 5. Date de test
@@ -201,3 +201,4 @@ Separat: **2–3 ore de exersat modificări live** fără AI (de ex. câmp nou `
 
 **Note / unde am rămas:**
 - Etapa 1 este implementată și verificată: serverul Express rulează pe portul 3000, iar GET /api/health răspunde cu {"status":"ok"}.
+- Etapa 2 este implementată și verificată: proiectul Vue are Router, Pinia, Vuetify și proxy către API-ul Express.
