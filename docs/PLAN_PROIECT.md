@@ -190,9 +190,9 @@ Separat: **2–3 ore de exersat modificări live** fără AI (de ex. câmp nou `
 - [ ] 0. Pregătire (Node.js, Firebase, GitHub)
 - [x] 1. Proiectul Express
 - [x] 2. Proiectul Vue
-- [ ] 3. Conexiunea Firestore
-- [ ] 4. Citirea datelor
-- [ ] 5. Date de test
+- [x] 3. Conexiunea Firestore
+- [x] 4. Citirea datelor
+- [x] 5. Date de test
 - [ ] 6. Autentificare
 - [ ] 7. Scriere în API
 - [ ] 8. CRUD în frontend
@@ -202,3 +202,7 @@ Separat: **2–3 ore de exersat modificări live** fără AI (de ex. câmp nou `
 **Note / unde am rămas:**
 - Etapa 1 este implementată și verificată: serverul Express rulează pe portul 3000, iar GET /api/health răspunde cu {"status":"ok"}.
 - Etapa 2 este implementată și verificată: proiectul Vue are Router, Pinia, Vuetify și proxy către API-ul Express.
+- Etapa 3 este implementată și verificată: API-ul se conectează la Firestore prin Firebase Admin SDK; cheia este ignorată de Git, iar regulile production blochează accesul direct din browser.
+- Etapa 4 este implementată și verificată: rutele GET citesc adăposturi și animale; Vue afișează listele și mesaje când sunt goale.
+- Etapa 5 este implementată și verificată: scriptul seed a scris 3 adăposturi și 5 animale de test, iar API-ul și proxy-ul Vue le citesc.
+- Instalarea Firebase Admin a raportat avertismente moderate de audit pentru dependențe; nu am folosit `npm audit fix --force`.
