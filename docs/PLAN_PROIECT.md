@@ -206,4 +206,5 @@ Separat: **2–3 ore de exersat modificări live** fără AI (de ex. câmp nou `
 - Etapa 4 este implementată și verificată: rutele GET citesc adăposturi și animale; Vue afișează listele și mesaje când sunt goale.
 - Etapa 5 este implementată și verificată: scriptul seed a scris 3 adăposturi și 5 animale de test, iar API-ul și proxy-ul Vue le citesc.
 - Etapa 6 este implementată și verificată: înregistrarea și conectarea Firebase funcționează, ruta de cont este protejată, iar API-ul verifică ID token-ul.
+- Etapa 7 este implementată local: rutele POST/PUT/DELETE sunt protejate, validează datele și respectă legătura animal-adăpost; testele de validare și răspunsurile 401 au trecut. Mai trebuie testată o scriere reală cu token valid.
 - Instalarea Firebase Admin a raportat avertismente moderate de audit pentru dependențe; nu am folosit `npm audit fix --force`.
